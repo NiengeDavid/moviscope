@@ -5,7 +5,7 @@ A production-quality movie discovery app built with Next.js 15, TypeScript, and 
 > "This product uses the TMDB API but is not endorsed or certified by TMDB."
 
 **Live URL:** []  
-**Repository:** [l]
+**Repository:** []
 
 ---
 
