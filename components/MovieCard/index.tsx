@@ -10,7 +10,9 @@ interface MovieCardProps {
 
 export default function MovieCard({ movie, priority = false }: MovieCardProps) {
   const posterUrl = getImageUrl(movie.poster_path, "w500");
-  const releaseYear = movie.release_date?.split("-")[0] ?? "N/A";
+  const releaseYear = movie.release_date
+    ? movie.release_date.split("-")[0]
+    : "N/A";
   const rating = movie.vote_average.toFixed(1);
 
   return (
