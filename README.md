@@ -4,15 +4,15 @@ A production-quality movie discovery app built with Next.js 15, TypeScript, and 
 
 > "This product uses the TMDB API but is not endorsed or certified by TMDB."
 
-**Live URL:** []  
-**Repository:** []
+**Live URL:** [https://frontend-assessment-david-nienge.vercel.app/]  
+**Repository:** [https://github.com/NiengeDavid/frontend-assessment-David-Nienge]
 
 ---
 
 ## Quick Start
 
 ```bash
-git clone 
+git clone https://github.com/NiengeDavid/frontend-assessment-David-Nienge.git
 cd frontend-assessment-your-name
 pnpm install
 cp .env.example .env.local   # add your TMDB credentials
@@ -208,5 +208,3 @@ Cloudflare Workers via OpenNext is the better long-term choice for production �
 - **Testing** — Vitest + React Testing Library
 - **Deployment** — Vercel
 - **API** — [The Movie Database (TMDB)](https://developer.themoviedb.org)
-
-
