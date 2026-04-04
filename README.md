@@ -13,9 +13,9 @@ A production-quality movie discovery app built with Next.js 15, TypeScript, and 
 
 ```bash
 git clone https://github.com/NiengeDavid/frontend-assessment-David-Nienge.git
-cd frontend-assessment-your-name
+cd frontend-assessment-David-Nienge
 pnpm install
-cp .env.example .env.local   # add your TMDB credentials
+cp env.example .env.local   # add your TMDB credentials
 pnpm dev
 ```
 
@@ -26,7 +26,7 @@ Visit `http://localhost:3000`
 ## Environment Variables
 
 ```bash
-# .env.example
+# env.example
 TMDB_READ_ACCESS_TOKEN=
 TMDB_API_KEY=
 ```
